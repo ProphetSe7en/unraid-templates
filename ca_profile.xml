@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<CommunityApplications>
+  <Profile>Self-hosted tools by ProphetSe7en: Radarr and Sonarr helpers, container monitoring, a VPN gateway and Discord cleanup, most of them with a web UI. Each app links to where you can get help.</Profile>
+  <Icon>https://avatars.githubusercontent.com/u/27929995?v=4</Icon>
+  <WebPage>https://github.com/ProphetSe7en</WebPage>
+  <DonateText>All apps are free and open source. If you like them, you can support their development on Ko-fi.</DonateText>
+  <DonateLink>https://ko-fi.com/prophetse7en</DonateLink>
+</CommunityApplications>
